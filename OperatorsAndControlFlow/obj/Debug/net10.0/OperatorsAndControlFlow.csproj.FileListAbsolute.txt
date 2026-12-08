@@ -1,0 +1,14 @@
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\OperatorsAndControlFlow\bin\Debug\net10.0\OperatorsAndControlFlow.exe
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\OperatorsAndControlFlow\bin\Debug\net10.0\OperatorsAndControlFlow.deps.json
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\OperatorsAndControlFlow\bin\Debug\net10.0\OperatorsAndControlFlow.runtimeconfig.json
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\OperatorsAndControlFlow\bin\Debug\net10.0\OperatorsAndControlFlow.dll
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\OperatorsAndControlFlow\bin\Debug\net10.0\OperatorsAndControlFlow.pdb
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\OperatorsAndControlFlow\obj\Debug\net10.0\OperatorsAndControlFlow.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\OperatorsAndControlFlow\obj\Debug\net10.0\OperatorsAndControlFlow.AssemblyInfoInputs.cache
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\OperatorsAndControlFlow\obj\Debug\net10.0\OperatorsAndControlFlow.AssemblyInfo.cs
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\OperatorsAndControlFlow\obj\Debug\net10.0\OperatorsAndControlFlow.csproj.CoreCompileInputs.cache
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\OperatorsAndControlFlow\obj\Debug\net10.0\OperatorsAndControlFlow.dll
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\OperatorsAndControlFlow\obj\Debug\net10.0\refint\OperatorsAndControlFlow.dll
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\OperatorsAndControlFlow\obj\Debug\net10.0\OperatorsAndControlFlow.pdb
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\OperatorsAndControlFlow\obj\Debug\net10.0\OperatorsAndControlFlow.genruntimeconfig.cache
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\OperatorsAndControlFlow\obj\Debug\net10.0\ref\OperatorsAndControlFlow.dll

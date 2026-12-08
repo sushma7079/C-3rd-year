@@ -1,0 +1,14 @@
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\week4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.exe
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\week4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.deps.json
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\week4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.runtimeconfig.json
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\week4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.dll
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\week4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.pdb
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.AssemblyInfoInputs.cache
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.AssemblyInfo.cs
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.csproj.CoreCompileInputs.cache
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.dll
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\week4\ClassObjectMethods\obj\Debug\net10.0\refint\ClassObjectMethods.dll
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.pdb
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\week4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.genruntimeconfig.cache
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\C#\week4\ClassObjectMethods\obj\Debug\net10.0\ref\ClassObjectMethods.dll

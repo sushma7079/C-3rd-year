@@ -1,0 +1,14 @@
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\c#\week1\ConsoleApp1\PersonalDetails\bin\Debug\net10.0\PersonalDetails.exe
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\c#\week1\ConsoleApp1\PersonalDetails\bin\Debug\net10.0\PersonalDetails.deps.json
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\c#\week1\ConsoleApp1\PersonalDetails\bin\Debug\net10.0\PersonalDetails.runtimeconfig.json
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\c#\week1\ConsoleApp1\PersonalDetails\bin\Debug\net10.0\PersonalDetails.dll
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\c#\week1\ConsoleApp1\PersonalDetails\bin\Debug\net10.0\PersonalDetails.pdb
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\c#\week1\ConsoleApp1\PersonalDetails\obj\Debug\net10.0\PersonalDetails.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\c#\week1\ConsoleApp1\PersonalDetails\obj\Debug\net10.0\PersonalDetails.AssemblyInfoInputs.cache
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\c#\week1\ConsoleApp1\PersonalDetails\obj\Debug\net10.0\PersonalDetails.AssemblyInfo.cs
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\c#\week1\ConsoleApp1\PersonalDetails\obj\Debug\net10.0\PersonalDetails.csproj.CoreCompileInputs.cache
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\c#\week1\ConsoleApp1\PersonalDetails\obj\Debug\net10.0\PersonalDetails.dll
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\c#\week1\ConsoleApp1\PersonalDetails\obj\Debug\net10.0\refint\PersonalDetails.dll
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\c#\week1\ConsoleApp1\PersonalDetails\obj\Debug\net10.0\PersonalDetails.pdb
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\c#\week1\ConsoleApp1\PersonalDetails\obj\Debug\net10.0\PersonalDetails.genruntimeconfig.cache
+C:\Users\dell\OneDrive - London Metropolitan University\Desktop\c#\week1\ConsoleApp1\PersonalDetails\obj\Debug\net10.0\ref\PersonalDetails.dll
